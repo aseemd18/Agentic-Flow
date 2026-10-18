@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.streamlit/secrets.toml
+data/rfp_eval.db
+.env
