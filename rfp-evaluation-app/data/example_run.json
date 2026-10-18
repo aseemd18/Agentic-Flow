@@ -1,0 +1,555 @@
+{
+  "rfp_run_id": "RFP-DEMO-20261018",
+  "created_at": "2026-10-18T00:00:00+00:00",
+  "status": "completed",
+  "evaluation_mode": "Synthetic demo scores",
+  "criteria": [
+    {
+      "criterion_id": 1,
+      "name": "Technical Capability",
+      "description": "Architecture, integrations, scalability, and technical fit.",
+      "weight": 30.0,
+      "max_score": 10,
+      "is_active": 1
+    },
+    {
+      "criterion_id": 2,
+      "name": "Implementation Plan",
+      "description": "Timeline, milestones, staffing, and risk plan.",
+      "weight": 20.0,
+      "max_score": 10,
+      "is_active": 1
+    },
+    {
+      "criterion_id": 3,
+      "name": "Commercial Value",
+      "description": "Pricing clarity, total cost, and assumptions.",
+      "weight": 20.0,
+      "max_score": 10,
+      "is_active": 1
+    },
+    {
+      "criterion_id": 4,
+      "name": "Security & Compliance",
+      "description": "Controls, certifications, privacy, and auditability.",
+      "weight": 20.0,
+      "max_score": 10,
+      "is_active": 1
+    },
+    {
+      "criterion_id": 5,
+      "name": "Support & Experience",
+      "description": "Support model, similar projects, and references.",
+      "weight": 10.0,
+      "max_score": 10,
+      "is_active": 1
+    }
+  ],
+  "suppliers": [
+    {
+      "supplier_name": "NexaWorks",
+      "submission_date": "2026-10-18",
+      "experience_rating": 8,
+      "evaluation": {
+        "supplier_name": "NexaWorks",
+        "criteria": [
+          {
+            "criterion_id": 1,
+            "name": "Technical Capability",
+            "score": 8,
+            "max_score": 10,
+            "weight": 30.0,
+            "justification": "Synthetic demo assessment. Cloud design with documented integration and scale approach.",
+            "evidence": "Cloud design with documented integration and scale approach."
+          },
+          {
+            "criterion_id": 2,
+            "name": "Implementation Plan",
+            "score": 9,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. Detailed 12-week milestones, staffing, and risk reviews.",
+            "evidence": "Detailed 12-week milestones, staffing, and risk reviews."
+          },
+          {
+            "criterion_id": 3,
+            "name": "Commercial Value",
+            "score": 8,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. USD 420,000 itemized first-year estimate.",
+            "evidence": "USD 420,000 itemized first-year estimate."
+          },
+          {
+            "criterion_id": 4,
+            "name": "Security & Compliance",
+            "score": 8,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. ISO 27001 controls, encryption, and incident plan.",
+            "evidence": "ISO 27001 controls, encryption, and incident plan."
+          },
+          {
+            "criterion_id": 5,
+            "name": "Support & Experience",
+            "score": 9,
+            "max_score": 10,
+            "weight": 10.0,
+            "justification": "Synthetic demo assessment. 24/7 support with response targets and three references.",
+            "evidence": "24/7 support with response targets and three references."
+          }
+        ],
+        "risks": [
+          "Synthetic demonstration result; not an actual model judgment."
+        ],
+        "overall_summary": "Repeatable fictional scorecard for the classroom walkthrough."
+      },
+      "criterion_results": [
+        {
+          "criterion_id": 1,
+          "name": "Technical Capability",
+          "score": 8,
+          "max_score": 10,
+          "weight": 30.0,
+          "justification": "Synthetic demo assessment. Cloud design with documented integration and scale approach.",
+          "evidence": "Cloud design with documented integration and scale approach.",
+          "benchmark": 9.0,
+          "gap": -1.0,
+          "relative_percent": 88.88888888888889
+        },
+        {
+          "criterion_id": 2,
+          "name": "Implementation Plan",
+          "score": 9,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. Detailed 12-week milestones, staffing, and risk reviews.",
+          "evidence": "Detailed 12-week milestones, staffing, and risk reviews.",
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_percent": 100.0
+        },
+        {
+          "criterion_id": 3,
+          "name": "Commercial Value",
+          "score": 8,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. USD 420,000 itemized first-year estimate.",
+          "evidence": "USD 420,000 itemized first-year estimate.",
+          "benchmark": 10.0,
+          "gap": -2.0,
+          "relative_percent": 80.0
+        },
+        {
+          "criterion_id": 4,
+          "name": "Security & Compliance",
+          "score": 8,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. ISO 27001 controls, encryption, and incident plan.",
+          "evidence": "ISO 27001 controls, encryption, and incident plan.",
+          "benchmark": 9.0,
+          "gap": -1.0,
+          "relative_percent": 88.88888888888889
+        },
+        {
+          "criterion_id": 5,
+          "name": "Support & Experience",
+          "score": 9,
+          "max_score": 10,
+          "weight": 10.0,
+          "justification": "Synthetic demo assessment. 24/7 support with response targets and three references.",
+          "evidence": "24/7 support with response targets and three references.",
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_percent": 100.0
+        }
+      ],
+      "absolute_score": 83.0,
+      "ppi": 90.44444444444444,
+      "final_rank": 1
+    },
+    {
+      "supplier_name": "Apex Systems",
+      "submission_date": "2026-10-18",
+      "experience_rating": 7,
+      "evaluation": {
+        "supplier_name": "Apex Systems",
+        "criteria": [
+          {
+            "criterion_id": 1,
+            "name": "Technical Capability",
+            "score": 9,
+            "max_score": 10,
+            "weight": 30.0,
+            "justification": "Synthetic demo assessment. Modular cloud architecture and documented APIs.",
+            "evidence": "Modular cloud architecture and documented APIs."
+          },
+          {
+            "criterion_id": 2,
+            "name": "Implementation Plan",
+            "score": 7,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. Two phase delivery and moderate 16-week schedule.",
+            "evidence": "Two phase delivery and moderate 16-week schedule."
+          },
+          {
+            "criterion_id": 3,
+            "name": "Commercial Value",
+            "score": 6,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. USD 540,000 first-year estimate with assumptions.",
+            "evidence": "USD 540,000 first-year estimate with assumptions."
+          },
+          {
+            "criterion_id": 4,
+            "name": "Security & Compliance",
+            "score": 9,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. SOC 2 Type II, encryption, and audit logging described.",
+            "evidence": "SOC 2 Type II, encryption, and audit logging described."
+          },
+          {
+            "criterion_id": 5,
+            "name": "Support & Experience",
+            "score": 7,
+            "max_score": 10,
+            "weight": 10.0,
+            "justification": "Synthetic demo assessment. Named support desk and two comparable deployments.",
+            "evidence": "Named support desk and two comparable deployments."
+          }
+        ],
+        "risks": [
+          "Synthetic demonstration result; not an actual model judgment."
+        ],
+        "overall_summary": "Repeatable fictional scorecard for the classroom walkthrough."
+      },
+      "criterion_results": [
+        {
+          "criterion_id": 1,
+          "name": "Technical Capability",
+          "score": 9,
+          "max_score": 10,
+          "weight": 30.0,
+          "justification": "Synthetic demo assessment. Modular cloud architecture and documented APIs.",
+          "evidence": "Modular cloud architecture and documented APIs.",
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_percent": 100.0
+        },
+        {
+          "criterion_id": 2,
+          "name": "Implementation Plan",
+          "score": 7,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. Two phase delivery and moderate 16-week schedule.",
+          "evidence": "Two phase delivery and moderate 16-week schedule.",
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_percent": 77.77777777777779
+        },
+        {
+          "criterion_id": 3,
+          "name": "Commercial Value",
+          "score": 6,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. USD 540,000 first-year estimate with assumptions.",
+          "evidence": "USD 540,000 first-year estimate with assumptions.",
+          "benchmark": 10.0,
+          "gap": -4.0,
+          "relative_percent": 60.0
+        },
+        {
+          "criterion_id": 4,
+          "name": "Security & Compliance",
+          "score": 9,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. SOC 2 Type II, encryption, and audit logging described.",
+          "evidence": "SOC 2 Type II, encryption, and audit logging described.",
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_percent": 100.0
+        },
+        {
+          "criterion_id": 5,
+          "name": "Support & Experience",
+          "score": 7,
+          "max_score": 10,
+          "weight": 10.0,
+          "justification": "Synthetic demo assessment. Named support desk and two comparable deployments.",
+          "evidence": "Named support desk and two comparable deployments.",
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_percent": 77.77777777777779
+        }
+      ],
+      "absolute_score": 78.0,
+      "ppi": 85.33333333333334,
+      "final_rank": 2
+    },
+    {
+      "supplier_name": "Orbit Digital",
+      "submission_date": "2026-10-18",
+      "experience_rating": 9,
+      "evaluation": {
+        "supplier_name": "Orbit Digital",
+        "criteria": [
+          {
+            "criterion_id": 1,
+            "name": "Technical Capability",
+            "score": 7,
+            "max_score": 10,
+            "weight": 30.0,
+            "justification": "Synthetic demo assessment. Platform capabilities listed; integration details remain vague.",
+            "evidence": "Platform capabilities listed; integration details remain vague."
+          },
+          {
+            "criterion_id": 2,
+            "name": "Implementation Plan",
+            "score": 6,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. 14-week milestones; staffing and dependencies unclear.",
+            "evidence": "14-week milestones; staffing and dependencies unclear."
+          },
+          {
+            "criterion_id": 3,
+            "name": "Commercial Value",
+            "score": 7,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. USD 455,000 with annual support line.",
+            "evidence": "USD 455,000 with annual support line."
+          },
+          {
+            "criterion_id": 4,
+            "name": "Security & Compliance",
+            "score": 7,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. Encryption and annual assessment described.",
+            "evidence": "Encryption and annual assessment described."
+          },
+          {
+            "criterion_id": 5,
+            "name": "Support & Experience",
+            "score": 8,
+            "max_score": 10,
+            "weight": 10.0,
+            "justification": "Synthetic demo assessment. Ten years experience, named references, and 24/7 option.",
+            "evidence": "Ten years experience, named references, and 24/7 option."
+          }
+        ],
+        "risks": [
+          "Synthetic demonstration result; not an actual model judgment."
+        ],
+        "overall_summary": "Repeatable fictional scorecard for the classroom walkthrough."
+      },
+      "criterion_results": [
+        {
+          "criterion_id": 1,
+          "name": "Technical Capability",
+          "score": 7,
+          "max_score": 10,
+          "weight": 30.0,
+          "justification": "Synthetic demo assessment. Platform capabilities listed; integration details remain vague.",
+          "evidence": "Platform capabilities listed; integration details remain vague.",
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_percent": 77.77777777777779
+        },
+        {
+          "criterion_id": 2,
+          "name": "Implementation Plan",
+          "score": 6,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. 14-week milestones; staffing and dependencies unclear.",
+          "evidence": "14-week milestones; staffing and dependencies unclear.",
+          "benchmark": 9.0,
+          "gap": -3.0,
+          "relative_percent": 66.66666666666666
+        },
+        {
+          "criterion_id": 3,
+          "name": "Commercial Value",
+          "score": 7,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. USD 455,000 with annual support line.",
+          "evidence": "USD 455,000 with annual support line.",
+          "benchmark": 10.0,
+          "gap": -3.0,
+          "relative_percent": 70.0
+        },
+        {
+          "criterion_id": 4,
+          "name": "Security & Compliance",
+          "score": 7,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. Encryption and annual assessment described.",
+          "evidence": "Encryption and annual assessment described.",
+          "benchmark": 9.0,
+          "gap": -2.0,
+          "relative_percent": 77.77777777777779
+        },
+        {
+          "criterion_id": 5,
+          "name": "Support & Experience",
+          "score": 8,
+          "max_score": 10,
+          "weight": 10.0,
+          "justification": "Synthetic demo assessment. Ten years experience, named references, and 24/7 option.",
+          "evidence": "Ten years experience, named references, and 24/7 option.",
+          "benchmark": 9.0,
+          "gap": -1.0,
+          "relative_percent": 88.88888888888889
+        }
+      ],
+      "absolute_score": 69.0,
+      "ppi": 75.11111111111111,
+      "final_rank": 3
+    },
+    {
+      "supplier_name": "BrightPath Tech",
+      "submission_date": "2026-10-18",
+      "experience_rating": 3,
+      "evaluation": {
+        "supplier_name": "BrightPath Tech",
+        "criteria": [
+          {
+            "criterion_id": 1,
+            "name": "Technical Capability",
+            "score": 6,
+            "max_score": 10,
+            "weight": 30.0,
+            "justification": "Synthetic demo assessment. Hosted workflow with limited integration detail.",
+            "evidence": "Hosted workflow with limited integration detail."
+          },
+          {
+            "criterion_id": 2,
+            "name": "Implementation Plan",
+            "score": 9,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. Eight-week launch with weekly milestones.",
+            "evidence": "Eight-week launch with weekly milestones."
+          },
+          {
+            "criterion_id": 3,
+            "name": "Commercial Value",
+            "score": 10,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. USD 315,000; optional migration costs excluded.",
+            "evidence": "USD 315,000; optional migration costs excluded."
+          },
+          {
+            "criterion_id": 4,
+            "name": "Security & Compliance",
+            "score": 4,
+            "max_score": 10,
+            "weight": 20.0,
+            "justification": "Synthetic demo assessment. Encryption mentioned; audit and privacy evidence limited.",
+            "evidence": "Encryption mentioned; audit and privacy evidence limited."
+          },
+          {
+            "criterion_id": 5,
+            "name": "Support & Experience",
+            "score": 5,
+            "max_score": 10,
+            "weight": 10.0,
+            "justification": "Synthetic demo assessment. One relevant reference and small delivery team.",
+            "evidence": "One relevant reference and small delivery team."
+          }
+        ],
+        "risks": [
+          "Synthetic demonstration result; not an actual model judgment."
+        ],
+        "overall_summary": "Repeatable fictional scorecard for the classroom walkthrough."
+      },
+      "criterion_results": [
+        {
+          "criterion_id": 1,
+          "name": "Technical Capability",
+          "score": 6,
+          "max_score": 10,
+          "weight": 30.0,
+          "justification": "Synthetic demo assessment. Hosted workflow with limited integration detail.",
+          "evidence": "Hosted workflow with limited integration detail.",
+          "benchmark": 9.0,
+          "gap": -3.0,
+          "relative_percent": 66.66666666666666
+        },
+        {
+          "criterion_id": 2,
+          "name": "Implementation Plan",
+          "score": 9,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. Eight-week launch with weekly milestones.",
+          "evidence": "Eight-week launch with weekly milestones.",
+          "benchmark": 9.0,
+          "gap": 0.0,
+          "relative_percent": 100.0
+        },
+        {
+          "criterion_id": 3,
+          "name": "Commercial Value",
+          "score": 10,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. USD 315,000; optional migration costs excluded.",
+          "evidence": "USD 315,000; optional migration costs excluded.",
+          "benchmark": 10.0,
+          "gap": 0.0,
+          "relative_percent": 100.0
+        },
+        {
+          "criterion_id": 4,
+          "name": "Security & Compliance",
+          "score": 4,
+          "max_score": 10,
+          "weight": 20.0,
+          "justification": "Synthetic demo assessment. Encryption mentioned; audit and privacy evidence limited.",
+          "evidence": "Encryption mentioned; audit and privacy evidence limited.",
+          "benchmark": 9.0,
+          "gap": -5.0,
+          "relative_percent": 44.44444444444444
+        },
+        {
+          "criterion_id": 5,
+          "name": "Support & Experience",
+          "score": 5,
+          "max_score": 10,
+          "weight": 10.0,
+          "justification": "Synthetic demo assessment. One relevant reference and small delivery team.",
+          "evidence": "One relevant reference and small delivery team.",
+          "benchmark": 9.0,
+          "gap": -4.0,
+          "relative_percent": 55.55555555555556
+        }
+      ],
+      "absolute_score": 69.0,
+      "ppi": 74.44444444444444,
+      "final_rank": 4
+    }
+  ],
+  "warnings": [],
+  "ranking_rule": "Sort by PPI descending, submission date ascending, experience rating descending, then supplier name ascending (case-insensitive).",
+  "formula_notes": {
+    "absolute_score": "sum((criterion score / maximum score) * criterion weight)",
+    "criterion_benchmark": "highest supplier score for that criterion",
+    "criterion_gap": "supplier score - benchmark",
+    "relative_performance_percent": "supplier score / benchmark * 100; when benchmark is zero, all suppliers receive 100% for that criterion",
+    "ppi": "sum(relative performance percent * criterion weight / 100)"
+  }
+}
