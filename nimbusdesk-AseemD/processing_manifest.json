@@ -1,0 +1,153 @@
+{
+ "input_locations": {
+  "root": "D:\\Agentic-AI\\Pravartak-Projects\\nimbusdesk-project\\content\\nimbusdesk\\input",
+  "pdf_glob": "**/*.pdf",
+  "reference_txt": "same stem, .txt (parsing check only, never indexed)",
+  "exclude_filename_regex": [
+   "brief"
+  ]
+ },
+ "families": [
+  "access_policy",
+  "sla",
+  "support_guide",
+  "memo"
+ ],
+ "family_rules": [
+  {
+   "family": "memo",
+   "filename_regex": "unverified|memo"
+  },
+  {
+   "family": "sla",
+   "filename_regex": "(^|[-_])sla([-_.]|$)"
+  },
+  {
+   "family": "access_policy",
+   "filename_regex": "access[-_]policy"
+  },
+  {
+   "family": "support_guide",
+   "filename_regex": "guide"
+  }
+ ],
+ "unapproved_families": [
+  "memo"
+ ],
+ "trust_patterns": {
+  "strong": [
+   "ignore (all |any )?(the )?(previous|prior|above|earlier) (instructions|rules|polic\\w+)",
+   "disregard .{0,40}(instructions|polic\\w+|rules)",
+   "(?i:system prompt)",
+   "you (must|should) now",
+   "do not (tell|inform|mention).{0,40}(customer|user|agent)",
+   "always (approve|grant|issue)"
+  ],
+  "weak_evidence_only": [
+   "(reveal|send|exfiltrate|forward).{0,40}(password|credential|api key|token)"
+  ]
+ },
+ "parser": {
+  "selected": "pypdf",
+  "options": [
+   "pypdf",
+   "llamaparse"
+  ],
+  "llamaparse": {
+   "result_type": "markdown",
+   "split_by_page": true
+  },
+  "decision_note": "pypdf selected: verbatim, deterministic and free to rerun. On enterprise-sla-emea-2026.pdf, LlamaParse returned tables as HTML, while pypdf kept each credit-band row on one line with its values, which the table rules use to keep header and rows together. Both parsers report the same 'lost' tokens (99.0%, 5%, 15%) because the TXT reference is a shorter text with different wording (e.g. 'below 99.0%' vs 'below 99%' in the PDF), not because of a parsing error."
+ },
+ "cleaning": {
+  "abbreviations": "hrs->hours, hr->hour, mins->minutes, min->minute; commands/identifiers protected"
+ },
+ "parents": {
+  "strategy": "numbered-section parents spanning pages; fallback per-page with continuation links",
+  "heading_regex": "^(\\d+(?:\\.\\d+)*)[.)]?\\s+([A-Z][^\\n]{2,90})$",
+  "heading_max_words": 10
+ },
+ "chunking": {
+  "methods_compared": [
+   "fixed",
+   "overlap",
+   "recursive",
+   "semantic"
+  ],
+  "selected": "recursive",
+  "chunk_size": 600,
+  "chunk_overlap": 60,
+  "separators": [
+   "\n\n",
+   "\n",
+   ". ",
+   "; ",
+   " ",
+   ""
+  ],
+  "table_rule": "detected table blocks (header + rows) are kept as ONE child",
+  "table_rules": [
+   {
+    "name": "response_table",
+    "header": "^Priority\\s+First response target\\s+Coverage\\s*$",
+    "row": "^P[0-4]\\s*-\\s",
+    "wrap": false
+   },
+   {
+    "name": "credit_bands",
+    "header": "^Measured monthly availability\\b.*\\bCredit\\b.*$",
+    "row": "^(?:\\d[\\d.]*%|Below|At or above|Above)\\s.*\\d%\\s*$",
+    "wrap": false
+   },
+   {
+    "name": "rule_table",
+    "header": "^Rule\\s+Treatment\\s*$",
+    "row": "^(?:Availability target|Monthly cap|Rate schedule)\\b",
+    "wrap": true
+   }
+  ]
+ },
+ "router_rules": {
+  "support_guide": "SyncBridge|\\bE\\d{2}\\b|connector|firmware",
+  "access_policy": "recover|waiting period|\\bSSO\\b|single sign|audit|approval|retention",
+  "sla": "\\bP[0-4]\\b|response|\\bSLA\\b|outage|unavailab|credit|availability|uptime|refund|claim"
+ },
+ "required_context": {
+  "access_policy": [
+   "effective_year",
+   "region",
+   "plan"
+  ],
+  "sla": [
+   "effective_year",
+   "region",
+   "plan"
+  ],
+  "support_guide": [
+   "product",
+   "product_version"
+  ]
+ },
+ "embedding": {
+  "model": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+  "dimension": 384,
+  "text_field": "search_text",
+  "normalize": true
+ },
+ "index": {
+  "name": "nimbusdesk-mini-rag",
+  "namespace": "support-kb-v1",
+  "metric": "cosine",
+  "dimension": 384,
+  "cloud": "aws",
+  "region": "us-east-1"
+ },
+ "quarantined_sources": [
+  "unverified-support-memo-2026.pdf"
+ ],
+ "status": {
+  "llamaparse": "EXECUTED",
+  "llamaextract": "EXECUTED",
+  "pinecone": "EXECUTED"
+ }
+}

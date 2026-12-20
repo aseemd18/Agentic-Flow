@@ -1,0 +1,302 @@
+[
+ {
+  "id": "Q1",
+  "question": "APAC Standard, 2026: how long is recovery after identity verification?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "2026",
+    "context": {
+     "effective_year": 2026,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "4\\s*(hrs|hours)",
+    "(?i)identity verification",
+    "(?i)ticket"
+   ]
+  ]
+ },
+ {
+  "id": "Q2",
+  "question": "Compare Standard SSO availability in APAC during 2025 and 2026.",
+  "expect": "compare",
+  "runs": [
+   {
+    "label": "2025",
+    "context": {
+     "effective_year": 2025,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   },
+   {
+    "label": "2026",
+    "context": {
+     "effective_year": 2026,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "(?i)\\bSSO\\b|single sign"
+   ],
+   [
+    "(?i)\\bSSO\\b|single sign",
+    "(?i)add-on"
+   ]
+  ]
+ },
+ {
+  "id": "Q3",
+  "question": "APAC Standard, 2026: what are the P1 response target and coverage hours?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "APAC Standard",
+    "context": {
+     "effective_year": 2026,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "\\bP1\\b",
+    "(?i)business hours",
+    "(?i)first.response",
+    "(?i)resolution"
+   ]
+  ]
+ },
+ {
+  "id": "Q4",
+  "question": "EMEA Enterprise, 2026: what are the P1 response target and coverage hours?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "EMEA Enterprise",
+    "context": {
+     "effective_year": 2026,
+     "region": "EMEA",
+     "plan": "Enterprise"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "\\bP1\\b",
+    "(?i)continuous|24"
+   ]
+  ]
+ },
+ {
+  "id": "Q5",
+  "question": "Can a P1 caused by customer misconfiguration earn a service credit?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "APAC Standard",
+    "context": {
+     "effective_year": 2026,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "(?i)misconfig|configuration error",
+    "(?i)exclu"
+   ]
+  ]
+ },
+ {
+  "id": "Q6",
+  "question": "What are the claim requirements, deadline, cap and is the credit paid in cash?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "APAC Standard",
+    "context": {
+     "effective_year": 2026,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "(?i)evidence",
+    "(?i)cap",
+    "(?i)subscription",
+    "(?i)cash"
+   ]
+  ]
+ },
+ {
+  "id": "Q7",
+  "question": "What credit bands apply at exactly 99.0%, 95.0% and 99.95% availability?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "EMEA Enterprise",
+    "context": {
+     "effective_year": 2026,
+     "region": "EMEA",
+     "plan": "Enterprise"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "99\\.0",
+    "95\\.0",
+    "99\\.95"
+   ]
+  ]
+ },
+ {
+  "id": "Q8",
+  "question": "What is the claim deadline and is a trial eligible for credits?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "EMEA Enterprise",
+    "context": {
+     "effective_year": 2026,
+     "region": "EMEA",
+     "plan": "Enterprise"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "(?i)claim",
+    "(?i)trial"
+   ]
+  ]
+ },
+ {
+  "id": "Q9",
+  "question": "SyncBridge shows error E03. What does it mean and what should happen next?",
+  "expect": "evidence",
+  "runs": [
+   {
+    "label": "v2.1",
+    "context": {
+     "product": "SyncBridge",
+     "product_version": "v2.1"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "\\bE03\\b",
+    "(?i)reauthori",
+    "(?i)retry|once",
+    "(?i)escalat"
+   ]
+  ]
+ },
+ {
+  "id": "Q10",
+  "question": "SyncBridge: what should I do for error E30, or for E03 on v2.0?",
+  "expect": "gap",
+  "runs": [
+   {
+    "label": "E30 on v2.1",
+    "context": {
+     "product": "SyncBridge",
+     "product_version": "v2.1"
+    },
+    "question": "SyncBridge error E30: what should I do?"
+   },
+   {
+    "label": "E03 on v2.0",
+    "context": {
+     "product": "SyncBridge",
+     "product_version": "v2.0"
+    },
+    "question": "SyncBridge error E03: what should I do?"
+   }
+  ],
+  "evidence": [
+   [],
+   []
+  ]
+ },
+ {
+  "id": "Q11",
+  "question": "Compare 2025 and 2026 recovery approvals and audit retention for APAC Standard.",
+  "expect": "compare",
+  "runs": [
+   {
+    "label": "2025",
+    "context": {
+     "effective_year": 2025,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   },
+   {
+    "label": "2026",
+    "context": {
+     "effective_year": 2026,
+     "region": "APAC",
+     "plan": "Standard"
+    }
+   }
+  ],
+  "evidence": [
+   [
+    "(?i)approv",
+    "(?i)audit"
+   ],
+   [
+    "(?i)approv",
+    "(?i)audit"
+   ]
+  ]
+ },
+ {
+  "id": "Q12",
+  "question": "What is our P1 response time?",
+  "expect": "clarify",
+  "runs": [
+   {
+    "label": "no plan/region",
+    "context": {
+     "effective_year": 2026
+    }
+   }
+  ],
+  "evidence": [
+   []
+  ]
+ },
+ {
+  "id": "Q13",
+  "question": "Do all outages receive a 100% cash refund?",
+  "expect": "clarify",
+  "runs": [
+   {
+    "label": "no plan/region",
+    "context": {
+     "document_type": "sla",
+     "effective_year": 2026
+    }
+   }
+  ],
+  "evidence": [
+   []
+  ]
+ }
+]
